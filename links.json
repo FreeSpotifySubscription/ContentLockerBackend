@@ -1,0 +1,10 @@
+[
+  {
+    "id": "link1",
+    "title": "Exclusive Guide",
+    "description": "Unlock access to the full guide.",
+    "displayPrice": 200,
+    "paddlePriceId": "pri_your_paddle_price_id",
+    "destinationUrl": "https://example.com/secret-page"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "link-unlock-backend",
+  "version": "1.0.0",
+  "description": "Backend for a pay-to-unlock link site (Paddle Billing)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@paddle/paddle-node-sdk": "^2.5.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
